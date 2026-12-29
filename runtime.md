@@ -39,6 +39,8 @@ mindmap
       抗碎片设计: 68个Size Classes + 8KB Page + mspan位图管理
       内存归还: Scavenger后台线程定期释放空闲物理页
 ```
+![runtime](./resources/runtime.png)
+
 
 ---
 
